@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "deny": [
+      "Read(../**)",
+      "Edit(../**)",
+      "Write(../**)",
+      "Bash(cat ~/.*)",
+      "Bash(cat /etc/*)",
+      "Bash(find / *)",
+      "Bash(ls ~/*)"
+    ]
+  }
+}
